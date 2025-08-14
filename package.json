@@ -1,0 +1,26 @@
+{
+  "name": "ifree-service",
+  "version": "1.0.0",
+  "description": "IMEI Check Service with user accounts and credit system",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm start",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "setup-admin": "cd server && node scripts/createAdminUser.js",
+    "create-test-checks": "curl -X POST http://localhost:5000/api/imei/create-test-checks -H \"x-auth-token: YOUR_AUTH_TOKEN_HERE\""
+  },
+  "keywords": [
+    "imei",
+    "check",
+    "api",
+    "react",
+    "express"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "concurrently": "^7.6.0"
+  }
+}

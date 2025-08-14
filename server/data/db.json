@@ -1,0 +1,116 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin User",
+      "email": "admin@test.com",
+      "password": "$2a$10$DtHu4SfLvJFO7iz4lV8pB.aAF76tQF2V61q.XFehERFSI64H8Qpuu",
+      "role": "admin",
+      "credits": 100,
+      "checkHistory": [
+        {
+          "id": 1650345678901,
+          "imei": "000000000000000",
+          "serviceId": 0,
+          "result": "Clean - This is a test check",
+          "details": {
+            "model": "iPhone Test Model",
+            "serialNumber": "TESTSERIAL123",
+            "activationStatus": "Clean",
+            "purchaseDate": "2023-01-01"
+          },
+          "createdAt": "2025-04-18T10:30:00.000Z"
+        },
+        {
+          "id": 1650345678902,
+          "imei": "000000000000000",
+          "serviceId": 131,
+          "result": "Clean - iCloud Lock Status Check",
+          "details": {
+            "model": "iPhone 13 Pro",
+            "serialNumber": "IC131TEST456",
+            "icloudStatus": "Clean",
+            "lockStatus": "Unlocked",
+            "activationStatus": "Clean"
+          },
+          "createdAt": "2025-04-18T09:30:00.000Z"
+        }
+      ],
+      "transactions": [
+        {
+          "id": 1650345678903,
+          "amount": 50,
+          "credits": 65,
+          "transactionId": "TXID-1234567890",
+          "status": "completed",
+          "createdAt": "2025-04-17T14:30:00.000Z"
+        }
+      ],
+      "createdAt": "2025-04-17T10:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "name": "Test User",
+      "email": "user@test.com",
+      "password": "$2a$10$DtHu4SfLvJFO7iz4lV8pB.AmRGz0FdiWt.SZ27Ewca1bbD4lH9G4O",
+      "role": "user",
+      "credits": 50,
+      "checkHistory": [],
+      "transactions": [],
+      "createdAt": "2025-04-17T10:05:00.000Z"
+    },
+    {
+      "id": 3,
+      "name": "younes",
+      "email": "rjkjkerje@gmail.com",
+      "password": "$2a$10$WCcUidX0WQK/OcxEFwxcBeFhqLqVJ4QNznWd0H6PNdahnagjMK2D2",
+      "role": "user",
+      "credits": 10,
+      "createdAt": "2025-07-18T10:17:04.976Z",
+      "checkHistory": [],
+      "transactions": []
+    }
+  ],
+  "imeiChecks": [
+    {
+      "id": 1650345678901,
+      "userId": 1,
+      "imei": "000000000000000",
+      "serviceId": 0,
+      "result": "Clean - This is a test check",
+      "details": {
+        "model": "iPhone Test Model",
+        "serialNumber": "TESTSERIAL123",
+        "activationStatus": "Clean",
+        "purchaseDate": "2023-01-01"
+      },
+      "createdAt": "2025-04-18T10:30:00.000Z"
+    },
+    {
+      "id": 1650345678902,
+      "userId": 1,
+      "imei": "000000000000000",
+      "serviceId": 131,
+      "result": "Clean - iCloud Lock Status Check",
+      "details": {
+        "model": "iPhone 13 Pro",
+        "serialNumber": "IC131TEST456",
+        "icloudStatus": "Clean",
+        "lockStatus": "Unlocked",
+        "activationStatus": "Clean"
+      },
+      "createdAt": "2025-04-18T09:30:00.000Z"
+    }
+  ],
+  "transactions": [
+    {
+      "id": 1650345678903,
+      "userId": 1,
+      "amount": 50,
+      "credits": 65,
+      "transactionId": "TXID-1234567890",
+      "status": "completed",
+      "createdAt": "2025-04-17T14:30:00.000Z"
+    }
+  ]
+}
